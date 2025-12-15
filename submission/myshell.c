@@ -492,7 +492,7 @@ int main(int argc, char *argv[]) {
             }
 
             if (retrieved_cmd == NULL) {
-                fprintf(stderr, "Error: invalid history index\n");
+                printf("Error: invalid history index\n");
                 continue;
             }
 

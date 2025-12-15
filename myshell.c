@@ -458,9 +458,13 @@ int main(int argc, char *argv[]) {
             break;
         }
 
-        /* Remove newline for comparison */
+        /* Remove newline and carriage return */
         size_t len = strlen(input);
         if (len > 0 && input[len-1] == '\n') {
+            input[len-1] = '\0';
+            len--;
+        }
+        if (len > 0 && input[len-1] == '\r') {
             input[len-1] = '\0';
         }
 
